@@ -4,7 +4,7 @@ Website portofolio pribadi saya, dibangun dengan React, TypeScript, dan Vite.
 Menampilkan pengalaman kerja, pendidikan, skill, dan project-project yang
 pernah saya kerjakan.
 
-🔗 **Live demo:** [your-portfolio.vercel.app](#)
+🔗 **Live demo:** [https://bayudamarbr.netlify.app/](#)
 
 ## Tech Stack
 
